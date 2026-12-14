@@ -24,3 +24,7 @@ After editing files in `geo-ai-optimizer/`, rebuild the package:
 ```bash
 rm -f geo-ai-optimizer.skill && zip -r geo-ai-optimizer.skill geo-ai-optimizer
 ```
+
+## License
+
+MIT. See `LICENSE`.
